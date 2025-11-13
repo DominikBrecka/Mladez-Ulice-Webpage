@@ -1,0 +1,13 @@
+# WordPress core files
+wp-admin/
+wp-includes/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# LocalWP config
+local-config.php
+
+# Optional: ignore uploads if you sync separately
+wp-content/uploads/

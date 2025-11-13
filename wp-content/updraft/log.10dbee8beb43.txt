@@ -1,0 +1,502 @@
+0000.000 (0) Opened log file at time: Thu, 13 Nov 2025 15:51:23 +0000 on http://mladez-ulice.local
+0000.006 (0) UpdraftPlus WordPress backup plugin (https://updraftplus.com): 1.25.9 WP: 6.8.3 PHP: 8.2.27 (cgi-fcgi, Windows NT DAMNIKPC 10.0 build 26100 (Windows 11) AMD64) MySQL: 8.0.35 (max packet size=1073741824) WPLANG: en_US Server: nginx/1.26.1 safe_mode: 0 max_execution_time: 900 memory_limit: 256M (used: 9.9M | 12M) multisite: N openssl: OpenSSL 3.0.15 3 Sep 2024 mcrypt: N LANG:  WP Proxy: disabled ZipArchive::addFile: Y
+0000.009 (0) Free space on disk containing Updraft's temporary directory: 285087.6 MB
+0000.016 (0) Tasks: Backup files: 1 (schedule: unset) Backup DB: 1 (schedule: unset)
+0000.020 (0) Semaphore (fd, wp_options) being initialised
+0000.033 (0) Requesting semaphore lock (fd) (apparently not via scheduler)
+0000.043 (0) Set semaphore last lock (fd) time to 2025-11-13 15:51:23
+0000.047 (0) Semaphore lock (fd) complete
+0000.059 (0) Backup run: resumption=0, nonce=10dbee8beb43, file_nonce=10dbee8beb43 begun at=1763049083 (0s ago), job type=backup
+0000.066 (0) Scheduling a resumption (1) after 300 seconds (1763049383) in case this run gets aborted
+0000.090 (0) Checking if we have a zip executable available
+0000.097 (0) Creation of backups of directories: beginning
+0000.111 (0) Beginning creation of dump of plugins (split every: 400 MB)
+0002.300 (0) Total entities for the zip file: 2400 directories, 11234 files (0 skipped as non-modified), 188.6 MB
+0002.345 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 100 files added (on-disk size: 0 KB)
+0002.376 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 200 files added (on-disk size: 0 KB)
+0002.406 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 300 files added (on-disk size: 0 KB)
+0002.437 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 400 files added (on-disk size: 0 KB)
+0002.466 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 500 files added (on-disk size: 0 KB)
+0002.497 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 600 files added (on-disk size: 0 KB)
+0002.528 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 700 files added (on-disk size: 0 KB)
+0002.557 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 800 files added (on-disk size: 0 KB)
+0002.585 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 900 files added (on-disk size: 0 KB)
+0002.616 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 1000 files added (on-disk size: 0 KB)
+0002.621 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (14.2 MB, 11234 files batched, 1001 (1001) added so far); re-opening (prior size: 0 KB)
+0003.300 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 1100 files added (on-disk size: 6051.7 KB)
+0003.315 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 1200 files added (on-disk size: 6051.7 KB)
+0003.345 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 1300 files added (on-disk size: 6051.7 KB)
+0003.356 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 25 MB added on this batch (26.5 MB, 11234 files batched, 323 (1324) added so far); re-opening (prior size: 6051.7 KB)
+0004.718 (0) A useful amount of data was added after this amount of zip processing: 1.9 s (normalised: 1.8 s, rate: 14383.5 KB/s)
+0004.727 (0) Performance is good - will increase the amount of data we attempt to batch (time=1.8886229991913, normalised_time=1.7798224700637, max_time=4.7228920459747, data points known=1, old_max_bytes=26214400, new_max_bytes=88371959)
+0004.770 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 1400 files added (on-disk size: 11875.5 KB)
+0004.797 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 1500 files added (on-disk size: 11875.5 KB)
+0004.816 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 1600 files added (on-disk size: 11875.5 KB)
+0004.839 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 1700 files added (on-disk size: 11875.5 KB)
+0004.869 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 1800 files added (on-disk size: 11875.5 KB)
+0004.900 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 1900 files added (on-disk size: 11875.5 KB)
+0004.932 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 2000 files added (on-disk size: 11875.5 KB)
+0004.962 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 2100 files added (on-disk size: 11875.5 KB)
+0004.990 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 2200 files added (on-disk size: 11875.5 KB)
+0005.019 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 2300 files added (on-disk size: 11875.5 KB)
+0005.030 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (25.3 MB, 11234 files batched, 1001 (2325) added so far); re-opening (prior size: 11875.5 KB)
+0006.595 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 2400 files added (on-disk size: 19860.9 KB)
+0006.626 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 2500 files added (on-disk size: 19860.9 KB)
+0006.657 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 2600 files added (on-disk size: 19860.9 KB)
+0006.687 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 2700 files added (on-disk size: 19860.9 KB)
+0006.717 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 2800 files added (on-disk size: 19860.9 KB)
+0006.747 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 2900 files added (on-disk size: 19860.9 KB)
+0006.776 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 3000 files added (on-disk size: 19860.9 KB)
+0006.806 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 3100 files added (on-disk size: 19860.9 KB)
+0006.837 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 3200 files added (on-disk size: 19860.9 KB)
+0006.867 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 3300 files added (on-disk size: 19860.9 KB)
+0006.878 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (7.1 MB, 11234 files batched, 1001 (3326) added so far); re-opening (prior size: 19860.9 KB)
+0007.355 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 3400 files added (on-disk size: 23231.3 KB)
+0007.379 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 3500 files added (on-disk size: 23231.3 KB)
+0007.408 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 3600 files added (on-disk size: 23231.3 KB)
+0007.438 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 3700 files added (on-disk size: 23231.3 KB)
+0007.469 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 3800 files added (on-disk size: 23231.3 KB)
+0007.502 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 3900 files added (on-disk size: 23231.3 KB)
+0007.536 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 4000 files added (on-disk size: 23231.3 KB)
+0007.573 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 4100 files added (on-disk size: 23231.3 KB)
+0007.601 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 4200 files added (on-disk size: 23231.3 KB)
+0007.630 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 4300 files added (on-disk size: 23231.3 KB)
+0007.642 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (22.8 MB, 11234 files batched, 1001 (4327) added so far); re-opening (prior size: 23231.3 KB)
+0008.852 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 4400 files added (on-disk size: 34364.5 KB)
+0008.883 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 4500 files added (on-disk size: 34364.5 KB)
+0008.913 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 4600 files added (on-disk size: 34364.5 KB)
+0008.942 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 4700 files added (on-disk size: 34364.5 KB)
+0008.972 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 4800 files added (on-disk size: 34364.5 KB)
+0009.000 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 4900 files added (on-disk size: 34364.5 KB)
+0009.028 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 5000 files added (on-disk size: 34364.5 KB)
+0009.058 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 5100 files added (on-disk size: 34364.5 KB)
+0009.087 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 5200 files added (on-disk size: 34364.5 KB)
+0009.120 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 5300 files added (on-disk size: 34364.5 KB)
+0009.132 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (12.1 MB, 11234 files batched, 1001 (5328) added so far); re-opening (prior size: 34364.5 KB)
+0009.810 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 5400 files added (on-disk size: 41758.3 KB)
+0009.840 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 5500 files added (on-disk size: 41758.3 KB)
+0009.871 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 5600 files added (on-disk size: 41758.3 KB)
+0009.902 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 5700 files added (on-disk size: 41758.3 KB)
+0009.931 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 5800 files added (on-disk size: 41758.3 KB)
+0009.959 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 5900 files added (on-disk size: 41758.3 KB)
+0009.990 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 6000 files added (on-disk size: 41758.3 KB)
+0010.018 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 6100 files added (on-disk size: 41758.3 KB)
+0010.049 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 6200 files added (on-disk size: 41758.3 KB)
+0010.080 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 6300 files added (on-disk size: 41758.3 KB)
+0010.092 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (18.3 MB, 11234 files batched, 1001 (6329) added so far); re-opening (prior size: 41758.3 KB)
+0011.580 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 6400 files added (on-disk size: 48815.9 KB)
+0011.607 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 6500 files added (on-disk size: 48815.9 KB)
+0011.622 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 6600 files added (on-disk size: 48815.9 KB)
+0011.656 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 6700 files added (on-disk size: 48815.9 KB)
+0011.684 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 6800 files added (on-disk size: 48815.9 KB)
+0011.715 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 6900 files added (on-disk size: 48815.9 KB)
+0011.746 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 7000 files added (on-disk size: 48815.9 KB)
+0011.777 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 7100 files added (on-disk size: 48815.9 KB)
+0011.808 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 7200 files added (on-disk size: 48815.9 KB)
+0011.836 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 7300 files added (on-disk size: 48815.9 KB)
+0011.848 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (8 MB, 11234 files batched, 1001 (7330) added so far); re-opening (prior size: 48815.9 KB)
+0012.523 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 7400 files added (on-disk size: 52052.9 KB)
+0012.555 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 7500 files added (on-disk size: 52052.9 KB)
+0012.585 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 7600 files added (on-disk size: 52052.9 KB)
+0012.616 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 7700 files added (on-disk size: 52052.9 KB)
+0012.644 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 7800 files added (on-disk size: 52052.9 KB)
+0012.674 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 7900 files added (on-disk size: 52052.9 KB)
+0012.704 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 8000 files added (on-disk size: 52052.9 KB)
+0012.732 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 8100 files added (on-disk size: 52052.9 KB)
+0012.761 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 8200 files added (on-disk size: 52052.9 KB)
+0012.790 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 8300 files added (on-disk size: 52052.9 KB)
+0012.802 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (29.7 MB, 11234 files batched, 1001 (8331) added so far); re-opening (prior size: 52052.9 KB)
+0014.996 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 8400 files added (on-disk size: 63055.9 KB)
+0015.026 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 8500 files added (on-disk size: 63055.9 KB)
+0015.056 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 8600 files added (on-disk size: 63055.9 KB)
+0015.087 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 8700 files added (on-disk size: 63055.9 KB)
+0015.119 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 8800 files added (on-disk size: 63055.9 KB)
+0015.149 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 8900 files added (on-disk size: 63055.9 KB)
+0015.178 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 9000 files added (on-disk size: 63055.9 KB)
+0015.209 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 9100 files added (on-disk size: 63055.9 KB)
+0015.238 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 9200 files added (on-disk size: 63055.9 KB)
+0015.267 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 9300 files added (on-disk size: 63055.9 KB)
+0015.283 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (10.8 MB, 11234 files batched, 1001 (9332) added so far); re-opening (prior size: 63055.9 KB)
+0016.297 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 9400 files added (on-disk size: 66702.4 KB)
+0016.328 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 9500 files added (on-disk size: 66702.4 KB)
+0016.361 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 9600 files added (on-disk size: 66702.4 KB)
+0016.391 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 9700 files added (on-disk size: 66702.4 KB)
+0016.421 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 9800 files added (on-disk size: 66702.4 KB)
+0016.450 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 9900 files added (on-disk size: 66702.4 KB)
+0016.479 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 10000 files added (on-disk size: 66702.4 KB)
+0016.510 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 10100 files added (on-disk size: 66702.4 KB)
+0016.541 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 10200 files added (on-disk size: 66702.4 KB)
+0016.568 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 10300 files added (on-disk size: 66702.4 KB)
+0016.575 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (6.8 MB, 11234 files batched, 1001 (10333) added so far); re-opening (prior size: 66702.4 KB)
+0017.571 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 10400 files added (on-disk size: 68690.3 KB)
+0017.602 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 10500 files added (on-disk size: 68690.3 KB)
+0017.630 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 10600 files added (on-disk size: 68690.3 KB)
+0017.659 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 10700 files added (on-disk size: 68690.3 KB)
+0017.688 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 10800 files added (on-disk size: 68690.3 KB)
+0017.719 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 10900 files added (on-disk size: 68690.3 KB)
+0017.748 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 11000 files added (on-disk size: 68690.3 KB)
+0017.780 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 11100 files added (on-disk size: 68690.3 KB)
+0017.809 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.tmp: 11200 files added (on-disk size: 68690.3 KB)
+0018.590 (0) Creating zip file manifest (backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.list-temp.tmp)
+0018.633 (0) Successfully created zip file manifest (size: 965034)
+0019.169 (0) Created plugins zip (0) - 71580 KB in 19.1 s (3757.5 KB/s) (sha1: d17395565577f555876a14739155aa7a2d4da4cc, sha256: c418aabc13717b8d05703e201cc443d6751bf4fba46efa2efa720ebb621a2a02)
+0019.187 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0019.191 (0) No remote despatch: user chose no remote backup service
+0019.195 (0) Recording as successfully uploaded: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip
+0019.203 (0) Deleting zip manifest (backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip.list.tmp)
+0019.212 (0) Retain: beginning examination of existing backup sets; user setting: retain_files=2, retain_db=2
+0019.217 (0) Number of backup sets in history: 0; groups (db): 1
+0019.220 (0) Number of backup sets in history: 0; groups (files): 1
+0019.224 (0) Retain: saving new backup history (sets now: 0) and finishing retain operation
+0019.243 (0) Beginning creation of dump of themes (split every: 400 MB)
+0019.340 (0) Total entities for the zip file: 81 directories, 520 files (0 skipped as non-modified), 21.4 MB
+0019.370 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-themes.zip.tmp: 100 files added (on-disk size: 0 KB)
+0019.400 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-themes.zip.tmp: 200 files added (on-disk size: 0 KB)
+0019.430 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-themes.zip.tmp: 300 files added (on-disk size: 0 KB)
+0019.459 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-themes.zip.tmp: 400 files added (on-disk size: 0 KB)
+0019.489 (0) Zip: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-themes.zip.tmp: 500 files added (on-disk size: 0 KB)
+0020.317 (0) Creating zip file manifest (backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-themes.zip.list-temp.tmp)
+0020.323 (0) Successfully created zip file manifest (size: 35029)
+0020.467 (0) Created themes zip (0) - 17525.2 KB in 1.2 s (14427.8 KB/s) (sha1: b92cc2a9c7d10b633f6562693172e26ae4cd4874, sha256: c4b279f37117067fb0e7f7b2e636a5809ae7e5e8e773403002ad0bb940fe4c8b)
+0020.479 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0020.483 (0) No remote despatch: user chose no remote backup service
+0020.487 (0) Recording as successfully uploaded: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-themes.zip
+0020.494 (0) Deleting zip manifest (backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-themes.zip.list.tmp)
+0020.503 (0) Retain: beginning examination of existing backup sets; user setting: retain_files=2, retain_db=2
+0020.508 (0) Number of backup sets in history: 0; groups (db): 1
+0020.512 (0) Number of backup sets in history: 0; groups (files): 1
+0020.517 (0) Retain: saving new backup history (sets now: 0) and finishing retain operation
+0020.533 (0) Exclusion option setting (uploads): backup*,*backups,backwpup*,wp-clone,snapshots,wp-staging
+0020.536 (0) Looking for candidates to backup in: C:\Users\LegoN\Local Sites\mladez-ulice\app\public/wp-content/uploads
+0020.541 (0) finding files: 2025: adding to list (1)
+0020.544 (0) finding files: dlm_uploads: adding to list (2)
+0020.552 (0) finding files: photo-gallery: adding to list (3)
+0020.558 (0) finding files: wpcf7_uploads: adding to list (4)
+0020.565 (0) Beginning creation of dump of uploads (split every: 400 MB)
+0020.575 (0) Total entities for the zip file: 5 directories, 3 files (0 skipped as non-modified), 0 MB
+0020.592 (0) Creating zip file manifest (backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-uploads.zip.list-temp.tmp)
+0020.597 (0) Successfully created zip file manifest (size: 147)
+0020.613 (0) Created uploads zip (0) - 1.2 KB in 0 s (30.3 KB/s) (sha1: b7402d6ceffc43af75da8a4e552ed098ac6e2a4d, sha256: 62cb7edc79b8aa2901cde2352f8004c83369f9fdd5d592a84fe5e5f842dfcf36)
+0020.625 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0020.629 (0) No remote despatch: user chose no remote backup service
+0020.631 (0) Recording as successfully uploaded: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-uploads.zip
+0020.639 (0) Deleting zip manifest (backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-uploads.zip.list.tmp)
+0020.647 (0) Retain: beginning examination of existing backup sets; user setting: retain_files=2, retain_db=2
+0020.651 (0) Number of backup sets in history: 0; groups (db): 1
+0020.654 (0) Number of backup sets in history: 0; groups (files): 1
+0020.658 (0) Retain: saving new backup history (sets now: 0) and finishing retain operation
+0020.669 (0) No backup of mu-plugins: excluded by user's options
+0020.677 (0) Beginning backup of other directories found in the content directory (index: 0)
+0020.680 (0) Exclusion option setting (others): upgrade,cache,updraft,backup*,*backups,mysql.sql,debug.log
+0020.684 (0) Looking for candidates to backup in: C:\Users\LegoN\Local Sites\mladez-ulice\app\public/wp-content
+0020.687 (0) finding files: index.php: adding to list (1)
+0020.691 (0) finding files: plugins: skipping: this is the plugins directory
+0020.694 (0) finding files: themes: skipping: this is the themes directory
+0020.697 (0) finding files: updraft: skipping: this is the updraft directory
+0020.700 (0) finding files: upgrade: skipping: excluded by options
+0020.705 (0) finding files: uploads: skipping: this is the uploads directory
+0020.713 (0) Total entities for the zip file: 0 directories, 1 files (0 skipped as non-modified), 0 MB
+0020.739 (0) Creating zip file manifest (backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-others.zip.list-temp.tmp)
+0020.744 (0) Successfully created zip file manifest (size: 43)
+0020.761 (0) Created others zip (0) - 0.1 KB in 0 s (2.9 KB/s) (sha1: f7a2584358a0c2a342857ab1daf212d9665682a2, sha256: 18df3aeb04df3b8787049d096ce0834aca41b3231b71d792dddbd962a8f2cb27)
+0020.772 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0020.778 (0) No remote despatch: user chose no remote backup service
+0020.781 (0) Recording as successfully uploaded: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-others.zip
+0020.788 (0) Deleting zip manifest (backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-others.zip.list.tmp)
+0020.796 (0) Retain: beginning examination of existing backup sets; user setting: retain_files=2, retain_db=2
+0020.800 (0) Number of backup sets in history: 0; groups (db): 1
+0020.803 (0) Number of backup sets in history: 0; groups (files): 1
+0020.807 (0) Retain: saving new backup history (sets now: 0) and finishing retain operation
+0020.832 (0) Saving backup status to database (elements: 8)
+0020.839 (0) Beginning creation of database dump (WordPress DB)
+0020.844 (0) SQL compatibility mode is: NO_ZERO_IN_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION
+0020.871 (0) Table wp_options: Total expected rows (via COUNT): 303
+0020.875 (0) Table is relatively small; fetch_rows will thus be: 500 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0020.918 (0) Table wp_options: Rows added in this batch (next record: 345): 299 (uncompressed bytes in this segment=896241) in 0.05 seconds
+0020.936 (0) Table wp_options: finishing file(s) (2, 215.4 KB)
+0020.949 (0) Table wp_users: Total expected rows (via COUNT): 1
+0020.952 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0020.961 (0) Table wp_users: Rows added in this batch (next record: 1): 1 (uncompressed bytes in this segment=1415) in 0.01 seconds
+0020.974 (0) Table wp_users: finishing file(s) (2, 0.6 KB)
+0020.990 (0) Table wp_usermeta: Total expected rows (via COUNT): 19
+0020.994 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0020.998 (0) Table wp_usermeta: Rows added in this batch (next record: 19): 19 (uncompressed bytes in this segment=1693) in 0.01 seconds
+0021.014 (0) Table wp_usermeta: finishing file(s) (2, 0.9 KB)
+0021.034 (0) Table wp_actionscheduler_actions: Total expected rows (via COUNT): 5
+0021.037 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0021.041 (0) Table wp_actionscheduler_actions: Rows added in this batch (next record: 13): 5 (uncompressed bytes in this segment=3876) in 0.02 seconds
+0021.058 (0) Table wp_actionscheduler_actions: finishing file(s) (2, 1 KB)
+0021.070 (0) Table wp_actionscheduler_claims: Total expected rows (via COUNT): 0
+0021.077 (0) Table wp_actionscheduler_claims: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=619) in 0.01 seconds
+0021.090 (0) Table wp_actionscheduler_claims: finishing file(s) (2, 0.4 KB)
+0021.103 (0) Table wp_actionscheduler_groups: Total expected rows (via COUNT): 4
+0021.108 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0021.115 (0) Table wp_actionscheduler_groups: Rows added in this batch (next record: 4): 4 (uncompressed bytes in this segment=756) in 0.01 seconds
+0021.130 (0) Table wp_actionscheduler_groups: finishing file(s) (2, 0.4 KB)
+0021.142 (0) Table wp_actionscheduler_logs: Total expected rows (via COUNT): 8
+0021.146 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0021.151 (0) Table wp_actionscheduler_logs: Rows added in this batch (next record: 8): 8 (uncompressed bytes in this segment=1515) in 0.01 seconds
+0021.164 (0) Table wp_actionscheduler_logs: finishing file(s) (2, 0.6 KB)
+0021.181 (0) Table wp_commentmeta: Total expected rows (via COUNT): 0
+0021.188 (0) Table wp_commentmeta: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=677) in 0.01 seconds
+0021.205 (0) Table wp_commentmeta: finishing file(s) (2, 0.4 KB)
+0021.217 (0) Table wp_comments: Total expected rows (via COUNT): 1
+0021.222 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0021.229 (0) Table wp_comments: Rows added in this batch (next record: 1): 1 (uncompressed bytes in this segment=2118) in 0.01 seconds
+0021.242 (0) Table wp_comments: finishing file(s) (2, 0.7 KB)
+0021.256 (0) Table wp_links: Total expected rows (via COUNT): 0
+0021.263 (0) Table wp_links: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1298) in 0.01 seconds
+0021.276 (0) Table wp_links: finishing file(s) (2, 0.5 KB)
+0021.295 (0) Table wp_postmeta: Total expected rows (via COUNT): 11
+0021.299 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0021.306 (0) Table wp_postmeta: Rows added in this batch (next record: 11): 11 (uncompressed bytes in this segment=3430) in 0.02 seconds
+0021.323 (0) Table wp_postmeta: finishing file(s) (2, 1.4 KB)
+0021.340 (0) Table wp_posts: Total expected rows (via COUNT): 7
+0021.344 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0021.348 (0) Table wp_posts: Rows added in this batch (next record: 7): 7 (uncompressed bytes in this segment=12476) in 0.01 seconds
+0021.366 (0) Table wp_posts: finishing file(s) (2, 3.6 KB)
+0021.384 (0) Table wp_shepherd_tec_tasks: Total expected rows (via COUNT): 1
+0021.388 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0021.391 (0) Table wp_shepherd_tec_tasks: Rows added in this batch (next record: 1): 1 (uncompressed bytes in this segment=1076) in 0.01 seconds
+0021.408 (0) Table wp_shepherd_tec_tasks: finishing file(s) (2, 0.6 KB)
+0021.422 (0) Table wp_tec_events: Total expected rows (via COUNT): 0
+0021.429 (0) Table wp_tec_events: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1046) in 0.01 seconds
+0021.442 (0) Table wp_tec_events: finishing file(s) (2, 0.5 KB)
+0021.455 (0) Table wp_tec_kv_cache: Total expected rows (approximate): 0
+0021.458 (0) Table wp_tec_kv_cache: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=544) in 0.00 seconds
+0021.472 (0) Table wp_tec_kv_cache: finishing file(s) (2, 0.3 KB)
+0021.483 (0) Table wp_tec_occurrences: Total expected rows (via COUNT): 0
+0021.486 (0) Table wp_tec_occurrences: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1102) in 0.00 seconds
+0021.499 (0) Table wp_tec_occurrences: finishing file(s) (2, 0.5 KB)
+0021.510 (0) Table wp_term_relationships: Total expected rows (approximate): 1
+0021.518 (0) Table wp_term_relationships: Rows added in this batch (next record: 100000): 1 (uncompressed bytes in this segment=690) in 0.01 seconds
+0021.531 (0) Table wp_term_relationships: finishing file(s) (2, 0.4 KB)
+0021.548 (0) Table wp_term_taxonomy: Total expected rows (via COUNT): 1
+0021.551 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0021.566 (0) Table wp_term_taxonomy: Rows added in this batch (next record: 1): 1 (uncompressed bytes in this segment=910) in 0.02 seconds
+0021.593 (0) Table wp_term_taxonomy: finishing file(s) (2, 0.4 KB)
+0021.608 (0) Table wp_termmeta: Total expected rows (via COUNT): 0
+0021.616 (0) Table wp_termmeta: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=650) in 0.01 seconds
+0021.635 (0) Table wp_termmeta: finishing file(s) (2, 0.4 KB)
+0021.647 (0) Table wp_terms: Total expected rows (via COUNT): 1
+0021.651 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0021.658 (0) Table wp_terms: Rows added in this batch (next record: 1): 1 (uncompressed bytes in this segment=728) in 0.01 seconds
+0021.672 (0) Table wp_terms: finishing file(s) (2, 0.4 KB)
+0021.686 (0) Table wp_bwg_album: Total expected rows (via COUNT): 0
+0021.694 (0) Table wp_bwg_album: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=858) in 0.01 seconds
+0021.707 (0) Table wp_bwg_album: finishing file(s) (2, 0.4 KB)
+0021.721 (0) Table wp_bwg_album_gallery: Total expected rows (via COUNT): 0
+0021.724 (0) Table wp_bwg_album_gallery: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=566) in 0.01 seconds
+0021.737 (0) Table wp_bwg_album_gallery: finishing file(s) (2, 0.3 KB)
+0021.750 (0) Table wp_bwg_file_paths: Total expected rows (via COUNT): 0
+0021.753 (0) Table wp_bwg_file_paths: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1560) in 0.01 seconds
+0021.767 (0) Table wp_bwg_file_paths: finishing file(s) (2, 0.5 KB)
+0021.783 (0) Table wp_bwg_gallery: Total expected rows (via COUNT): 0
+0021.786 (0) Table wp_bwg_gallery: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1191) in 0.01 seconds
+0021.800 (0) Table wp_bwg_gallery: finishing file(s) (2, 0.5 KB)
+0021.818 (0) Table wp_bwg_image: Total expected rows (via COUNT): 0
+0021.821 (0) Table wp_bwg_image: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1506) in 0.01 seconds
+0021.840 (0) Table wp_bwg_image: finishing file(s) (2, 0.5 KB)
+0021.853 (0) Table wp_bwg_image_comment: Total expected rows (via COUNT): 0
+0021.857 (0) Table wp_bwg_image_comment: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=818) in 0.01 seconds
+0021.873 (0) Table wp_bwg_image_comment: finishing file(s) (2, 0.4 KB)
+0021.886 (0) Table wp_bwg_image_rate: Total expected rows (via COUNT): 0
+0021.890 (0) Table wp_bwg_image_rate: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=602) in 0.01 seconds
+0021.904 (0) Table wp_bwg_image_rate: finishing file(s) (2, 0.3 KB)
+0021.917 (0) Table wp_bwg_image_tag: Total expected rows (via COUNT): 0
+0021.921 (0) Table wp_bwg_image_tag: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=509) in 0.01 seconds
+0021.935 (0) Table wp_bwg_image_tag: finishing file(s) (2, 0.3 KB)
+0021.948 (0) Table wp_bwg_shortcode: Total expected rows (via COUNT): 0
+0021.951 (0) Table wp_bwg_shortcode: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=468) in 0.01 seconds
+0021.964 (0) Table wp_bwg_shortcode: finishing file(s) (2, 0.3 KB)
+0021.982 (0) Table wp_bwg_theme: Total expected rows (via COUNT): 2
+0021.986 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0021.994 (0) Table wp_bwg_theme: Rows added in this batch (next record: 2): 2 (uncompressed bytes in this segment=41511) in 0.02 seconds
+0022.012 (0) Table wp_bwg_theme: finishing file(s) (2, 4.5 KB)
+0022.029 (0) Table wp_dlm_api_keys: Total expected rows (via COUNT): 0
+0022.037 (0) Table wp_dlm_api_keys: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=679) in 0.01 seconds
+0022.055 (0) Table wp_dlm_api_keys: finishing file(s) (2, 0.4 KB)
+0022.073 (0) Table wp_dlm_cookiemeta: Total expected rows (via COUNT): 0
+0022.081 (0) Table wp_dlm_cookiemeta: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=600) in 0.01 seconds
+0022.100 (0) Table wp_dlm_cookiemeta: finishing file(s) (2, 0.4 KB)
+0022.118 (0) Table wp_dlm_cookies: Total expected rows (via COUNT): 0
+0022.125 (0) Table wp_dlm_cookies: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=572) in 0.01 seconds
+0022.142 (0) Table wp_dlm_cookies: finishing file(s) (2, 0.4 KB)
+0022.156 (0) Table wp_dlm_downloads: Total expected rows (via COUNT): 0
+0022.160 (0) Table wp_dlm_downloads: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=604) in 0.01 seconds
+0022.172 (0) Table wp_dlm_downloads: finishing file(s) (2, 0.4 KB)
+0022.183 (0) Table wp_dlm_order: Total expected rows (via COUNT): 0
+0022.187 (0) Table wp_dlm_order: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=671) in 0.01 seconds
+0022.200 (0) Table wp_dlm_order: finishing file(s) (2, 0.4 KB)
+0022.214 (0) Table wp_dlm_order_customer: Total expected rows (via COUNT): 0
+0022.217 (0) Table wp_dlm_order_customer: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1393) in 0.00 seconds
+0022.231 (0) Table wp_dlm_order_customer: finishing file(s) (2, 0.4 KB)
+0022.245 (0) Table wp_dlm_order_item: Total expected rows (via COUNT): 0
+0022.248 (0) Table wp_dlm_order_item: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=910) in 0.00 seconds
+0022.262 (0) Table wp_dlm_order_item: finishing file(s) (2, 0.4 KB)
+0022.276 (0) Table wp_dlm_order_transaction: Total expected rows (via COUNT): 0
+0022.280 (0) Table wp_dlm_order_transaction: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1144) in 0.01 seconds
+0022.293 (0) Table wp_dlm_order_transaction: finishing file(s) (2, 0.5 KB)
+0022.306 (0) Table wp_dlm_reports_log: Total expected rows (approximate): 0
+0022.310 (0) Table wp_dlm_reports_log: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=615) in 0.01 seconds
+0022.323 (0) Table wp_dlm_reports_log: finishing file(s) (2, 0.3 KB)
+0022.337 (0) Table wp_dlm_session: Total expected rows (approximate): 0
+0022.340 (0) Table wp_dlm_session: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=583) in 0.00 seconds
+0022.354 (0) Table wp_dlm_session: finishing file(s) (2, 0.3 KB)
+0022.371 (0) Table wp_download_log: Total expected rows (via COUNT): 0
+0022.374 (0) Table wp_download_log: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=1214) in 0.01 seconds
+0022.393 (0) Table wp_download_log: finishing file(s) (2, 0.4 KB)
+0022.407 (0) Table wp_e_events: Total expected rows (via COUNT): 0
+0022.410 (0) Table wp_e_events: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=525) in 0.00 seconds
+0022.424 (0) Table wp_e_events: finishing file(s) (2, 0.3 KB)
+0022.436 (0) Table wp_wpmailsmtp_debug_events: Total expected rows (via COUNT): 0
+0022.441 (0) Table wp_wpmailsmtp_debug_events: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=700) in 0.01 seconds
+0022.456 (0) Table wp_wpmailsmtp_debug_events: finishing file(s) (2, 0.4 KB)
+0022.472 (0) Table wp_wpmailsmtp_tasks_meta: Total expected rows (via COUNT): 0
+0022.479 (0) Table wp_wpmailsmtp_tasks_meta: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=619) in 0.01 seconds
+0022.498 (0) Table wp_wpmailsmtp_tasks_meta: finishing file(s) (2, 0.4 KB)
+0022.516 (0) Table wp_yoast_indexable: Total expected rows (via COUNT): 0
+0022.524 (0) Table wp_yoast_indexable: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=3807) in 0.01 seconds
+0022.541 (0) Table wp_yoast_indexable: finishing file(s) (2, 1 KB)
+0022.553 (0) Table wp_yoast_indexable_hierarchy: Total expected rows (approximate): 0
+0022.556 (0) Table wp_yoast_indexable_hierarchy: Rows added in this batch (next record: 0): 0 (uncompressed bytes in this segment=734) in 0.00 seconds
+0022.572 (0) Table wp_yoast_indexable_hierarchy: finishing file(s) (2, 0.4 KB)
+0022.592 (0) Table wp_yoast_migrations: Total expected rows (via COUNT): 24
+0022.597 (0) Table is relatively small; fetch_rows will thus be: 20 (allow_further_reductions=1, is_first_fetch=1, known_bigger_than_table=1)
+0022.605 (0) Table wp_yoast_migrations: Rows added in this batch (next record: 24): 24 (uncompressed bytes in this segment=1261) in 0.02 seconds
+0022.618 (0) Table wp_yoast_migrations: finishing file(s) (2, 0.6 KB)
+0022.631 (0) Table wp_yoast_primary_term: Total expected rows (via COUNT): 0
+0022.638 (0) Table wp_yoast_primary_term: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=842) in 0.01 seconds
+0022.650 (0) Table wp_yoast_primary_term: finishing file(s) (2, 0.4 KB)
+0022.663 (0) Table wp_yoast_seo_links: Total expected rows (via COUNT): 0
+0022.667 (0) Table wp_yoast_seo_links: Rows added in this batch (next record: -1): 0 (uncompressed bytes in this segment=952) in 0.00 seconds
+0022.680 (0) Table wp_yoast_seo_links: finishing file(s) (2, 0.4 KB)
+0022.684 (0) PHP event: code E_WARNING: filemtime(): stat failed for C:\Users\LegoN\Local Sites\mladez-ulice\app\public/wp-content/updraft/backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db.gz (line 1923, C:\Users\LegoN\Local Sites\mladez-ulice\app\public\wp-content\plugins\updraftplus\backup.php)
+0022.689 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_options.table.tmpr346.gz (1/49/fopen): adding to final database dump
+0022.697 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_options.table.gz (2/49/fopen): adding to final database dump
+0022.702 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_users.table.tmpr2.gz (3/49/fopen): adding to final database dump
+0022.705 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_users.table.gz (4/49/fopen): adding to final database dump
+0022.709 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_usermeta.table.tmpr20.gz (5/49/fopen): adding to final database dump
+0022.714 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_usermeta.table.gz (6/49/fopen): adding to final database dump
+0022.717 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_actionscheduler_actions.table.tmpr14.gz (7/49/fopen): adding to final database dump
+0022.721 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_actionscheduler_actions.table.gz (8/49/fopen): adding to final database dump
+0022.724 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_actionscheduler_claims.table.tmpr0.gz (9/49/fopen): adding to final database dump
+0022.728 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_actionscheduler_claims.table.gz (10/49/fopen): adding to final database dump
+0022.731 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_actionscheduler_groups.table.tmpr5.gz (11/49/fopen): adding to final database dump
+0022.735 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_actionscheduler_groups.table.gz (12/49/fopen): adding to final database dump
+0022.738 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_actionscheduler_logs.table.tmpr9.gz (13/49/fopen): adding to final database dump
+0022.742 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_actionscheduler_logs.table.gz (14/49/fopen): adding to final database dump
+0022.745 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_commentmeta.table.tmpr0.gz (15/49/fopen): adding to final database dump
+0022.750 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_commentmeta.table.gz (16/49/fopen): adding to final database dump
+0022.753 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_comments.table.tmpr2.gz (17/49/fopen): adding to final database dump
+0022.757 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_comments.table.gz (18/49/fopen): adding to final database dump
+0022.760 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_links.table.tmpr0.gz (19/49/fopen): adding to final database dump
+0022.764 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_links.table.gz (20/49/fopen): adding to final database dump
+0022.768 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_postmeta.table.tmpr12.gz (21/49/fopen): adding to final database dump
+0022.772 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_postmeta.table.gz (22/49/fopen): adding to final database dump
+0022.776 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_posts.table.tmpr8.gz (23/49/fopen): adding to final database dump
+0022.780 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_posts.table.gz (24/49/fopen): adding to final database dump
+0022.782 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_shepherd_tec_tasks.table.tmpr2.gz (25/49/fopen): adding to final database dump
+0022.787 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_shepherd_tec_tasks.table.gz (26/49/fopen): adding to final database dump
+0022.790 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_tec_events.table.tmpr0.gz (27/49/fopen): adding to final database dump
+0022.794 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_tec_events.table.gz (28/49/fopen): adding to final database dump
+0022.797 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_tec_kv_cache.table.tmpr1.gz (29/49/fopen): adding to final database dump
+0022.801 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_tec_kv_cache.table.gz (30/49/fopen): adding to final database dump
+0022.804 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_tec_occurrences.table.tmpr0.gz (31/49/fopen): adding to final database dump
+0022.808 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_tec_occurrences.table.gz (32/49/fopen): adding to final database dump
+0022.811 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_term_relationships.table.tmpr100001.gz (33/49/fopen): adding to final database dump
+0022.815 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_term_relationships.table.gz (34/49/fopen): adding to final database dump
+0022.820 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_term_taxonomy.table.tmpr2.gz (35/49/fopen): adding to final database dump
+0022.823 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_term_taxonomy.table.gz (36/49/fopen): adding to final database dump
+0022.827 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_termmeta.table.tmpr0.gz (37/49/fopen): adding to final database dump
+0022.830 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_termmeta.table.gz (38/49/fopen): adding to final database dump
+0022.834 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_terms.table.tmpr2.gz (39/49/fopen): adding to final database dump
+0022.837 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_terms.table.gz (40/49/fopen): adding to final database dump
+0022.842 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_bwg_album.table.tmpr0.gz (41/49/fopen): adding to final database dump
+0022.846 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_bwg_album.table.gz (42/49/fopen): adding to final database dump
+0022.851 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_bwg_album_gallery.table.tmpr0.gz (43/49/fopen): adding to final database dump
+0022.856 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_bwg_album_gallery.table.gz (44/49/fopen): adding to final database dump
+0022.859 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_bwg_file_paths.table.tmpr0.gz (45/49/fopen): adding to final database dump
+0022.863 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_bwg_file_paths.table.gz (46/49/fopen): adding to final database dump
+0022.866 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_bwg_gallery.table.tmpr0.gz (47/49/fopen): adding to final database dump
+0022.870 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_bwg_gallery.table.gz (48/49/fopen): adding to final database dump
+0022.873 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_bwg_image.table.tmpr0.gz (49/49/fopen): adding to final database dump
+0022.878 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_bwg_image.table.gz (50/49/fopen): adding to final database dump
+0022.881 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_bwg_image_comment.table.tmpr0.gz (51/49/fopen): adding to final database dump
+0022.884 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_bwg_image_comment.table.gz (52/49/fopen): adding to final database dump
+0022.888 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_bwg_image_rate.table.tmpr0.gz (53/49/fopen): adding to final database dump
+0022.890 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_bwg_image_rate.table.gz (54/49/fopen): adding to final database dump
+0022.895 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_bwg_image_tag.table.tmpr0.gz (55/49/fopen): adding to final database dump
+0022.897 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_bwg_image_tag.table.gz (56/49/fopen): adding to final database dump
+0022.901 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_bwg_shortcode.table.tmpr0.gz (57/49/fopen): adding to final database dump
+0022.903 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_bwg_shortcode.table.gz (58/49/fopen): adding to final database dump
+0022.908 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_bwg_theme.table.tmpr3.gz (59/49/fopen): adding to final database dump
+0022.911 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_bwg_theme.table.gz (60/49/fopen): adding to final database dump
+0022.914 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_dlm_api_keys.table.tmpr0.gz (61/49/fopen): adding to final database dump
+0022.918 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_dlm_api_keys.table.gz (62/49/fopen): adding to final database dump
+0022.922 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_dlm_cookiemeta.table.tmpr0.gz (63/49/fopen): adding to final database dump
+0022.925 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_dlm_cookiemeta.table.gz (64/49/fopen): adding to final database dump
+0022.929 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_dlm_cookies.table.tmpr0.gz (65/49/fopen): adding to final database dump
+0022.933 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_dlm_cookies.table.gz (66/49/fopen): adding to final database dump
+0022.937 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_dlm_downloads.table.tmpr0.gz (67/49/fopen): adding to final database dump
+0022.940 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_dlm_downloads.table.gz (68/49/fopen): adding to final database dump
+0022.944 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_dlm_order.table.tmpr0.gz (69/49/fopen): adding to final database dump
+0022.947 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_dlm_order.table.gz (70/49/fopen): adding to final database dump
+0022.951 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_dlm_order_customer.table.tmpr0.gz (71/49/fopen): adding to final database dump
+0022.955 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_dlm_order_customer.table.gz (72/49/fopen): adding to final database dump
+0022.958 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_dlm_order_item.table.tmpr0.gz (73/49/fopen): adding to final database dump
+0022.961 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_dlm_order_item.table.gz (74/49/fopen): adding to final database dump
+0022.965 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_dlm_order_transaction.table.tmpr0.gz (75/49/fopen): adding to final database dump
+0022.969 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_dlm_order_transaction.table.gz (76/49/fopen): adding to final database dump
+0022.973 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_dlm_reports_log.table.tmpr1.gz (77/49/fopen): adding to final database dump
+0022.976 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_dlm_reports_log.table.gz (78/49/fopen): adding to final database dump
+0022.980 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_dlm_session.table.tmpr1.gz (79/49/fopen): adding to final database dump
+0022.984 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_dlm_session.table.gz (80/49/fopen): adding to final database dump
+0022.988 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_download_log.table.tmpr0.gz (81/49/fopen): adding to final database dump
+0022.991 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_download_log.table.gz (82/49/fopen): adding to final database dump
+0022.995 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_e_events.table.tmpr0.gz (83/49/fopen): adding to final database dump
+0022.998 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_e_events.table.gz (84/49/fopen): adding to final database dump
+0023.002 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_wpmailsmtp_debug_events.table.tmpr0.gz (85/49/fopen): adding to final database dump
+0023.006 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_wpmailsmtp_debug_events.table.gz (86/49/fopen): adding to final database dump
+0023.010 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_wpmailsmtp_tasks_meta.table.tmpr0.gz (87/49/fopen): adding to final database dump
+0023.013 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_wpmailsmtp_tasks_meta.table.gz (88/49/fopen): adding to final database dump
+0023.017 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_yoast_indexable.table.tmpr0.gz (89/49/fopen): adding to final database dump
+0023.020 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_yoast_indexable.table.gz (90/49/fopen): adding to final database dump
+0023.024 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_yoast_indexable_hierarchy.table.tmpr1.gz (91/49/fopen): adding to final database dump
+0023.027 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_yoast_indexable_hierarchy.table.gz (92/49/fopen): adding to final database dump
+0023.031 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_yoast_migrations.table.tmpr25.gz (93/49/fopen): adding to final database dump
+0023.034 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_yoast_migrations.table.gz (94/49/fopen): adding to final database dump
+0023.037 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_yoast_primary_term.table.tmpr0.gz (95/49/fopen): adding to final database dump
+0023.041 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_yoast_primary_term.table.gz (96/49/fopen): adding to final database dump
+0023.045 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_yoast_seo_links.table.tmpr0.gz (97/49/fopen): adding to final database dump
+0023.048 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db-table-wp_yoast_seo_links.table.gz (98/49/fopen): adding to final database dump
+0023.058 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db.gz: finished writing out complete database file (245.3 KB)
+0023.087 (0) Total database tables backed up: 49 (backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db.gz, size: 251323, sha1: d7752a2a975c114d2a2a63cb01d3af82788d720d, sha256: beda1552340f06bdeb9d9ccc7c9d151cd8e96551b9f20027c5cce0b1d61bbd96)
+0023.103 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-plugins.zip: plugins: This file has already been successfully processed
+0023.106 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-themes.zip: themes: This file has already been successfully processed
+0023.110 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-uploads.zip: uploads: This file has already been successfully processed
+0023.113 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-others.zip: others: This file has already been successfully processed
+0023.116 (0) backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db.gz: db: This file has not yet been successfully uploaded: will queue
+0023.119 (0) Saving backup history. Total backup size: 87.3 MB
+0023.127 (0) Requesting upload of the files that have not yet been successfully uploaded (1)
+0023.138 (0) Cloud backup selection (1/1): none with instance (1/1) (last)
+0023.141 (0) No remote despatch: user chose no remote backup service
+0023.145 (0) Recording as successfully uploaded: backup_2025-11-13-1551_Mladez_ulice_10dbee8beb43-db.gz
+0023.156 (0) Retain: beginning examination of existing backup sets; user setting: retain_files=2, retain_db=2
+0023.160 (0) Number of backup sets in history: 1; groups (db): 1
+0023.163 (0) Examining (for databases) backup set with group_id=0, nonce=10dbee8beb43, datestamp=1763049083 (Nov 13 2025 15:51:23)
+0023.167 (0) This backup set is the backup set just made, so will not be deleted.
+0023.167 (0) Number of backup sets in history: 1; groups (files): 1
+0023.170 (0) Examining (for files) backup set with nonce=10dbee8beb43, datestamp=1763049083 (Nov 13 2025 15:51:23)
+0023.170 (0) This backup set is the backup set just made, so will not be deleted.
+0023.175 (0) This backup set is the backup set just made, so will not be deleted.
+0023.175 (0) This backup set is the backup set just made, so will not be deleted.
+0023.175 (0) This backup set is the backup set just made, so will not be deleted.
+0023.175 (0) This backup set remains non-empty (f=1/d=1); will retain in history
+0023.177 (0) Retain: saving new backup history (sets now: 1) and finishing retain operation
+0023.185 (0) Resume backup (10dbee8beb43, 0): finish run
+0023.196 (0) Decremented the semaphore (fd) by 1
+0023.202 (0) Semaphore (fd) unlocked
+0023.205 (0) There were no errors in the uploads, so the 'resume' event (1) is being unscheduled
+0023.217 (0) No email will/can be sent - the user has not configured an email address.
+0023.220 (0) The backup succeeded and is now complete
